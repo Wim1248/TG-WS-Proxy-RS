@@ -7,5 +7,5 @@ Uses approximately 2–3 MB of RAM in the background.
 Portable, with no installation or additional dependencies required.
 
 <p align="center">
-  <img width="470" alt="TG WS Proxy RS" src="https://github.com/user-attachments/assets/b17325fe-72af-4619-b3a5-8614506a258c">
+  <img width="470" height="425" alt="555png" src="https://github.com/user-attachments/assets/399b7ef4-868e-454d-bd3d-3259be9fb849">
 </p>
